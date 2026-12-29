@@ -1,0 +1,17 @@
+node_modules/
+build/
+dist/
+coverage/
+playwright-report/
+test-results/
+.wrangler/
+.dev.vars
+.DS_Store
+*.log
+*.zip
+*.pem
+*.key
+service-account*.json
+firebase-applet-config.json
+.env*
+!.env.example

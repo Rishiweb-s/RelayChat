@@ -1,0 +1,6 @@
+{
+  "name": "RelayChat",
+  "description": "Real-time one-to-one messaging platform with persistent message history, live presence, read receipts, and secure authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
